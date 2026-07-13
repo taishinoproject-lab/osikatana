@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans JP", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Shippori Mincho", "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Custom Japanese colors for Oshigatana Compass */
+  --color-shui: #D9383A;       /* Traditional 朱色 (Cinnabar/Crimson Red) */
+  --color-shui-hover: #B72527; /* Darker 朱色 for hover states */
+  --color-ai: #0F2042;         /* Traditional 藍色 (Deep Japanese Indigo) */
+  --color-ai-light: #1E3A8A;   /* Lighter indigo for accents */
+  --color-washi: #F9F8F5;      /* Japanese Paper Washi (Warm Off-white) */
+}
+
+/* Custom styles for high-end look */
+.shippori {
+  font-family: var(--font-serif);
+}
+
+.noto {
+  font-family: var(--font-sans);
+}
+
